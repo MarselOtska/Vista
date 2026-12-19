@@ -1,4 +1,9 @@
-# android-vision
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/logo-dark.svg">
+    <img src="assets/readme/logo-light.svg" alt="android vision" width="460">
+  </picture>
+</p>
 
 <p align="center">
   <img src="assets/readme/hero.svg" alt="Vision: Cardboard VR, spatial screen." width="100%">
