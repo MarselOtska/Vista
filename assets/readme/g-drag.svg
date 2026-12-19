@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Pinch and drag">
+  <defs><radialGradient id="g"><stop offset="0" stop-color="#59E680" stop-opacity=".55"/><stop offset="1" stop-color="#59E680" stop-opacity="0"/></radialGradient></defs>
+  <rect width="120" height="120" rx="30" fill="#161A2E"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M22 88 C36 86 46 70 56 62" stroke="#59E680" stroke-opacity=".45" stroke-width="4" stroke-dasharray="2 9"/>
+  <circle cx="74" cy="48" r="20" fill="url(#g)" stroke="none"/><circle cx="74" cy="48" r="9" fill="#59E680" stroke="none"/><circle cx="74" cy="48" r="14" stroke="#59E680" stroke-width="2.5" stroke-opacity=".7"/>
+  <path d="M92 30 L102 20 M102 20 H92 M102 20 V30" stroke="#EEF3FF" stroke-width="4"/></g>
+</svg>

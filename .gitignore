@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+*.iml
+*.apk
+*.aab
+
+# Signing secrets
+keystore.properties
+*.jks
+*.keystore
+
+# Large media: publish as a release asset or video link instead
+*.mp4

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Turn your palm toward you">
+  <defs><radialGradient id="g"><stop offset="0" stop-color="#59E680" stop-opacity=".55"/><stop offset="1" stop-color="#59E680" stop-opacity="0"/></radialGradient></defs>
+  <rect width="120" height="120" rx="30" fill="#161A2E"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="22" y="14" width="76" height="22" rx="11" stroke="#EEF3FF" stroke-opacity=".85" stroke-width="3"/>
+  <circle cx="38" cy="25" r="3" fill="#EEF3FF" stroke="none"/><circle cx="53" cy="25" r="3" fill="#EEF3FF" stroke="none"/>
+  <circle cx="68" cy="25" r="3" fill="#EEF3FF" stroke="none"/><circle cx="83" cy="25" r="3" fill="#EEF3FF" stroke="none"/>
+  <path d="M42 104 C38 92 38 80 44 72 C50 64 70 64 76 72 C82 80 82 92 78 104" stroke="#EEF3FF" stroke-opacity=".5" stroke-width="4"/>
+  <circle cx="40" cy="56" r="6" fill="#73BFFF" fill-opacity="1" stroke="none"/><circle cx="52" cy="49" r="6" fill="#73BFFF" fill-opacity="1" stroke="none"/><circle cx="66" cy="49" r="6" fill="#73BFFF" fill-opacity="1" stroke="none"/><circle cx="78" cy="56" r="6" fill="#73BFFF" fill-opacity="1" stroke="none"/><circle cx="30" cy="78" r="6" fill="#73BFFF" fill-opacity="1" stroke="none"/></g>
+</svg>

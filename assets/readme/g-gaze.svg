@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Gaze to select">
+  <defs><radialGradient id="g"><stop offset="0" stop-color="#59E680" stop-opacity=".55"/><stop offset="1" stop-color="#59E680" stop-opacity="0"/></radialGradient></defs>
+  <rect width="120" height="120" rx="30" fill="#161A2E"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="60" cy="60" r="30" stroke="#EEF3FF" stroke-opacity=".25" stroke-width="5"/>
+  <path d="M60 30 A30 30 0 1 1 30 60" stroke="#59E680" stroke-width="5"/>
+  <circle cx="60" cy="60" r="5" fill="#EEF3FF" stroke="none"/></g>
+</svg>

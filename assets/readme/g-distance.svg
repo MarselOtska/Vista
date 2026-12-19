@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Grab the bar and move back and forth">
+  <defs><radialGradient id="g"><stop offset="0" stop-color="#59E680" stop-opacity=".55"/><stop offset="1" stop-color="#59E680" stop-opacity="0"/></radialGradient></defs>
+  <rect width="120" height="120" rx="30" fill="#161A2E"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="58" y="22" width="40" height="28" rx="6" stroke="#EEF3FF" stroke-opacity=".45" stroke-width="3"/>
+  <rect x="18" y="56" width="58" height="42" rx="8" stroke="#EEF3FF" stroke-width="3"/>
+  <path d="M34 106 H60" stroke="#EEF3FF" stroke-width="4"/>
+  <path d="M60 50 L74 40 M74 40 H64 M74 40 V49" stroke="#73BFFF" stroke-width="4"/>
+  <circle cx="47" cy="106" r="20" fill="url(#g)" stroke="none"/><circle cx="47" cy="106" r="9" fill="#59E680" stroke="none"/><circle cx="47" cy="106" r="14" stroke="#59E680" stroke-width="2.5" stroke-opacity=".7"/></g>
+</svg>
