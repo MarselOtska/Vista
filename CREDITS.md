@@ -1,6 +1,6 @@
 # Credits and license
 
-Vista is a GPL-3.0 fork of [Android Vision by yessGlory17](https://github.com/yessGlory17/android-vision/tree/3fb90eccd9990c2190d98c558481da67fbe78315). The original project provides the Android VR renderer, app windows, tracking and recording.
+Vista is maintained by [MarselOtska](https://github.com/MarselOtska). The Android VR renderer, app windows, tracking and recording come from [Android Vision](https://github.com/MarselOtska/Vista/tree/3fb90eccd9990c2190d98c558481da67fbe78315), licensed under GPL-3.0.
 
 Modified December 23, 2026. Vista changes the Android launcher and adds the browser preview, screenshots and browser tests.
 
