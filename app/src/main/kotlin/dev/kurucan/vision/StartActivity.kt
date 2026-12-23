@@ -53,7 +53,7 @@ class StartActivity : ComponentActivity() {
         prefs = Prefs(this)
         list = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         setContentView(ScrollView(this).apply {
-            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(0xFF26324A.toInt(), 0xFF54506B.toInt(), 0xFF8C6A6C.toInt()))
+            background = GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, intArrayOf(0xFF102B30.toInt(), 0xFF183B3B.toInt(), 0xFF315349.toInt()))
             isFillViewport = true
             addView(list, MATCH_PARENT, WRAP_CONTENT)
             setOnApplyWindowInsetsListener { _, insets ->
@@ -81,8 +81,8 @@ class StartActivity : ComponentActivity() {
 
     private fun render() {
         list.removeAllViews()
-        list.addView(label("Vision", 38f, 700))
-        list.addView(label("Put your phone in a headset and your apps open all around you.", 16f, 400, 0.75f).apply { setPadding(0, dp(6), 0, dp(24)) })
+        list.addView(label("Vista", 46f, 700))
+        list.addView(label("Choose a viewing mode. Adjust controls and camera access below.", 16f, 400, 0.75f).apply { setPadding(0, dp(6), 0, dp(24)) })
 
         card {
             val state = ShellClient.state(this@StartActivity)
@@ -97,8 +97,10 @@ class StartActivity : ComponentActivity() {
             if (action != null) addView(button(action, false) { resolve(state) }, params(top = 14))
         }
 
+        list.addView(button("Enter headset mode", true) { enter(true) }, params(top = 10))
+        list.addView(button("Try without a headset", false) { enter(false) }, params(top = 10, bottom = 24))
         card {
-            addView(label("How do you want to select?", 18f, 650))
+            addView(label("Selection controls", 18f, 650))
             addView(label("The volume-up key, a Bluetooth controller, a mouse and the headset button always work.", 15f, 400, 0.8f).apply { setPadding(0, dp(6), 0, dp(6)) })
             addView(toggle("Gaze to select", prefs.dwell) { prefs.dwell = it })
             addView(toggle("Hand tracking (keep the rear camera uncovered)", prefs.hands) {
@@ -115,17 +117,15 @@ class StartActivity : ComponentActivity() {
         }
 
         card {
-            addView(label("Demo video", 18f, 650))
+            addView(label("Session recording", 18f, 650))
             addView(label(
                 "When on, the headset view is recorded as a flat, sharp 1080p video for the whole VR session (no audio). " +
                     "It is saved to Movies/Vision in your gallery when you leave VR. The phone runs a little warmer while recording.",
                 15f, 400, 0.8f,
             ).apply { setPadding(0, dp(6), 0, dp(6)) })
-            addView(toggle("Record demo video", prefs.demo) { prefs.demo = it })
+            addView(toggle("Record this session", prefs.demo) { prefs.demo = it })
         }
 
-        list.addView(button("Start VR", true) { enter(true) }, params(top = 10))
-        list.addView(button("Try without a headset", false) { enter(false) }, params(top = 10))
         list.addView(label("To exit, select the exit icon on the left or use the back gesture on the home view.", 13f, 400, 0.7f).apply {
             gravity = Gravity.CENTER
             setPadding(0, dp(16), 0, 0)
@@ -166,7 +166,7 @@ class StartActivity : ComponentActivity() {
             setPadding(dp(20), dp(18), dp(20), dp(18))
             background = GradientDrawable().apply {
                 cornerRadius = dp(26).toFloat()
-                setColor(0x26FFFFFF)
+                setColor(0x14FFFFFF)
                 setStroke(dp(1), 0x33FFFFFF)
             }
             build()
@@ -189,7 +189,7 @@ class StartActivity : ComponentActivity() {
         if (primary) setTextColor(0xFF1C2433.toInt())
         val shape = GradientDrawable().apply {
             cornerRadius = dp(27).toFloat()
-            setColor(if (primary) Color.WHITE else 0x33FFFFFF)
+            setColor(if (primary) 0xFFCAFFDA.toInt() else 0x33FFFFFF)
         }
         background = RippleDrawable(ColorStateList.valueOf(0x33000000), shape, null)
         isClickable = true
@@ -206,7 +206,7 @@ class StartActivity : ComponentActivity() {
         minHeight = dp(52)
         isChecked = value
         thumbTintList = ColorStateList.valueOf(Color.WHITE)
-        trackTintList = ColorStateList(arrayOf(intArrayOf(android.R.attr.state_checked), intArrayOf()), intArrayOf(0xFF34C759.toInt(), 0x88FFFFFF.toInt()))
+        trackTintList = ColorStateList(arrayOf(intArrayOf(android.R.attr.state_checked), intArrayOf()), intArrayOf(0xFF329B79.toInt(), 0x88FFFFFF.toInt()))
         setOnCheckedChangeListener { _, checked -> change(checked) }
     }
 

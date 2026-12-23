@@ -1,3 +1,35 @@
+# Vista · Spatial Android
+
+Clone the repository and open [docs/index.html](docs/index.html) in your browser. No build, camera or headset is needed for the preview.
+
+![Vista browser preview](assets/vista.jpg)
+
+<p align="center">
+  <img src="assets/vista-focus.jpg" width="74%" alt="Focus timer floating over Red Valley">
+  <img src="assets/vista-mobile.jpg" width="21%" alt="Mobile workspace with the High Country environment">
+</p>
+
+## What changed
+
+Vista is a GPL-3.0 fork of [Android Vision by yessGlory17](https://github.com/yessGlory17/android-vision/tree/3fb90eccd9990c2190d98c558481da67fbe78315). The original project provides the Android VR renderer, app windows, tracking and recording.
+
+- **Android launcher** — Viewing modes now appear directly after the Shizuku status. A darker green palette and mint primary button distinguish the launch action from settings. The Android package ID remains unchanged, so builds signed with different keys cannot be installed side by side.
+- **Browser simulation** — Move a single window by dragging its title bar or focusing it and pressing arrow keys. Switch between a gallery, temporary notes and a focus timer. Change the landscape or enter cinema mode. Reloading clears all session state. The browser does not run Android apps.
+
+## Verification
+
+With Chrome and Node installed, run `npm install --prefix tests --no-save playwright` then `node tests/preview.cjs` from the repository root. The smoke test exercises desktop and mobile layouts. Verify headset tracking and camera permissions separately on an Android device.
+
+## Design credits
+
+The preview uses locally embedded [Lucide](https://lucide.dev/) icons from lucide-static 1.96.0. See the [icon license](docs/LUCIDE-LICENSE.txt).
+
+## Photo credits
+
+The browser preview uses photographs from Unsplash under the [Unsplash License](https://unsplash.com/license) — [lake](https://images.unsplash.com/photo-1470770841072-f978cf4d019e), [mountains](https://images.unsplash.com/photo-1464822759023-fed622ff2c3b), [valley](https://images.unsplash.com/photo-1509316785289-025f5b846b35) and [forest](https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05).
+
+## Original Android Vision guide and footage
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/logo-dark.svg">
