@@ -137,5 +137,5 @@ $("guide").onclick = () =>
   );
 $("about").onclick = () =>
   show(
-    '<h2>Vista for Android</h2><p>Vista is a redesign of <a href="https://github.com/yessGlory17/android-vision">Android Vision</a> by yessGlory17, distributed under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a>.</p><p>The original engine runs Android apps in VR. Vista adds a revised launcher and this browser simulation. The simulation uses sample apps and never accesses your camera.</p><p>The native app requires Android 13 or later and Shizuku to open installed apps.</p>',
+    "<h2>Vista</h2><p>Browse a photo collection, capture a thought or set aside 25 minutes to focus. Your workspace stays in place when you switch landscapes.</p><p>Notes last until you reload or close this tab.</p>",
   );
